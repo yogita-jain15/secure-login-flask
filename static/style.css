@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+.container {
+    margin: 50px auto;
+    width: 400px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px #ccc;
+}
+nav {
+    margin: 10px;
+}
+.flash.success { color: green; }
+.flash.danger { color: red; }
+.flash.warning { color: orange; }
+.flash.info { color: blue; }
